@@ -1,1 +1,1 @@
-# PE3---Operacions-aritm-tiques
+# PE3---Operacions-aritmetiques
